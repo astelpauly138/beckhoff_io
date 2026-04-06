@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:supabase.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(npx supabase:*)",
+      "Bash(SUPABASE_ACCESS_TOKEN=\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImttZGFjZXJoZHBmdXhjY2FocnR0Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NTE5MzkyOSwiZXhwIjoyMDkwNzY5OTI5fQ.0uERMd0M73obqKO1ucocrPvLiKyrDa-m8U9uASIKZLI\" npx supabase link --project-ref kmdacerhdpfuxccahrtt --password \"dummy\")",
+      "Bash(SUPABASE_ACCESS_TOKEN=\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImttZGFjZXJoZHBmdXhjY2FocnR0Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NTE5MzkyOSwiZXhwIjoyMDkwNzY5OTI5fQ.0uERMd0M73obqKO1ucocrPvLiKyrDa-m8U9uASIKZLI\" npx supabase db query \"SELECT version\\(\\)\" --linked --project-ref kmdacerhdpfuxccahrtt --experimental)",
+      "Bash(docker:*)",
+      "Bash(net start:*)",
+      "Bash(node bootstrap_db.js)",
+      "Bash(ipconfig)",
+      "Bash(ping:*)",
+      "Bash(pip show:*)",
+      "Bash(python:*)",
+      "Bash(supabase --version)",
+      "Bash(ls /c/Users/Astel/Desktop/beckhoff_io/.env*)",
+      "Bash(pip install:*)",
+      "Bash(tee /c/Users/Astel/Desktop/beckhoff_io/scraper_log.txt)"
+    ]
+  }
+}
